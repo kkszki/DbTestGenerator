@@ -88,8 +88,7 @@ namespace DbTestGenerator
                         Console.WriteLine("fur");
                     }
 
-
-                    nev += keresztnevek_nyers[veletlen_masodik_nev].Split('\t')[1];
+                                        nev += keresztnevek_nyers[veletlen_masodik_nev].Split('\t')[1];
                     emailhez += keresztnevek_nyers[veletlen_masodik_nev].Split('\t')[1].ToLower();
                 }
                 else

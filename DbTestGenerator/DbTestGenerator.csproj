@@ -92,9 +92,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Models\Email.cs" />
     <Compile Include="Models\Ember.cs" />
-    <Compile Include="Models\Nev.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
